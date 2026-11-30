@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The experimental record · Historical Libraries</title>
+<meta name="description" content="The principal trials, failures and incidents behind the Historical Libraries methods, with what was tested, what happened and what the evidence is.">
+<link rel="canonical" href="https://mdcollier.github.io/historical-libraries/methodology/record.html">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap-wide">
+    <a class="brand" href="../index.html">
+      <span class="brand-name">Historical Libraries</span>
+      <span class="brand-tag">UMN-Morris Responsible AI Lab · University of Minnesota Morris</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../hume-la-fleche/index.html">Hume and La Flèche</a></li>
+        <li><a href="../founders/index.html">Libraries of the Founders</a></li>
+        <li><a href="../methodology/index.html" aria-current="page">Methodology</a></li>
+        <li><a href="../about/index.html">About and Credits</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> → <a href="../methodology/index.html">Methodology</a> → The experimental record</p>
+  <p class="kicker">Research and methodology</p>
+  <h1>The experimental record</h1>
+  <p class="lead">The methods described on the <a href="../methodology/index.html">methodology page</a> were shaped by experiments, many of which failed or came out negative. This page lists the principal ones, so that readers can see the record the lessons rest on. It is a selection, not a complete log: the existing project site lists 78 studies, and further internal trials are not shown here. Each row states what the evidence is and how far it has been checked.</p>
+  <p class="measure">Fuller accounts of the earlier experiments are on the existing project site: <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/method/index.html">how the pages were made</a>, the <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/studies/index.html">list of studies and their outcomes</a>, and the <a href="https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/corrections/index.html">corrections and withdrawals</a>.</p>
+
+  <div class="table-scroll stackable" tabindex="0" role="region" aria-labelledby="tcap-record">
+  <table>
+    <caption id="tcap-record">Principal experiments, failures and incidents, 2026 (a selection)</caption>
+    <thead><tr><th scope="col">Experiment</th><th scope="col">What was tested</th><th scope="col">What happened</th><th scope="col">Evidence and its limits</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-label="Experiment">Fixed-length candidate list</th><td data-label="What was tested">Whether the fifty most similar passage pairs capture a book's points of contact with Hume.</td><td data-label="What happened">A well-known locus (personal identity) with the highest similarity in the corpus was absent from the fifty and appeared only when the list was extended to one hundred. A wider-net layer was added.</td><td data-label="Evidence and its limits">The instrument's records, for one book.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Trace of fifteen known pairs</th><td data-label="What was tested">Where in the machinery known pairs are lost.</td><td data-label="What happened">All fifteen survived the early stages and all were lost at a pruning stage. Later, one was excluded by close reading and ten were judged not real cases by model adjudication.</td><td data-label="Evidence and its limits">A diagnostic of the machinery, not a measure of recall.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Search for suppressed strong pairs</th><td data-label="What was tested">Whether strong pairs were being hidden by the output caps.</td><td data-label="What happened">No pair reached the range of the one known suppressed case; control pairs scored as high as candidates. Negative and cautionary.</td><td data-label="Evidence and its limits">Limited to the processed <cite lang="fr">Recherche</cite> and <cite lang="fr">Éclaircissements</cite> material.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Reliability of scores on French texts</th><td data-label="What was tested">Whether a passing score selects real relations.</td><td data-label="What happened">A panel of three models retained 5 of 18 passing pairs, none of 8 filtered pairs and none of 12 borderline pairs. The score was kept as a negative filter and for ordering a queue.</td><td data-label="Evidence and its limits">Three models judging 18 pairs; not ground truth; a provisional rule.</td></tr>
+      <tr><th scope="row" data-label="Experiment">The register gap between two French authors</th><td data-label="What was tested">Whether one author's distance from Hume was a fault of the model.</td><td data-label="What happened">Concluded to be a property of the texts: removing editorial apparatus made the profile worse, not better.
+
+      A later audit found damaged accents in part of the input; whether the gap survives clean input has not been established.
+
+      </td><td data-label="Evidence and its limits">Four doctrine-matched triplets.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A second embedding model</th><td data-label="What was tested">Whether a second model could replace the first for French retrieval.</td><td data-label="What happened">It recovered 8 of 27 reference cases and reduced negatives by 61.8 per cent. The reference set had been shaped by the first model, so the comparison was circular. Kept only as an auxiliary lens.</td><td data-label="Evidence and its limits">A circular evaluation; no independent reference.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A very small model as a screening gate</th><td data-label="What was tested">Whether a small model could screen candidates before reading.</td><td data-label="What happened">It dropped 11 of 18 reference cases and kept 38.9 per cent where 90 per cent was required, though it suppressed 44 of 45 negatives.</td><td data-label="Evidence and its limits">A reasoning review found consistent over-strictness, not noise.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Hosted open models as readers</th><td data-label="What was tested">Whether three hosted models could read French passages to the project's standard.</td><td data-label="What happened">None met the floor. A follow-up design is blocked for want of an independent bilingual reference.</td><td data-label="Evidence and its limits">No conclusion either way about the models' French.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Two-model primary review</th><td data-label="What was tested">Whether a pair of models could replace a single frontier reviewer.</td><td data-label="What happened">No pair qualified. One model escalated all 12 cases in the first phase.</td><td data-label="Evidence and its limits">A qualification series on a small case bank.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Repair of the lexical channel</th><td data-label="What was tested">Whether a repaired keyword channel reduces "magnet" passages that attract everything.</td><td data-label="What happened">The magnets' share of the top fifty fell from 0.58 to 0.50 and 0.48. Not completed: the blinded review packet has not been read.</td><td data-label="Evidence and its limits">8 evaluable positives; the blinding holds only for a reader without repository access.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A cross-language test line</th><td data-label="What was tested">Whether French and English versions of one author could calibrate cross-language retrieval.</td><td data-label="What happened">Stopped. An independent review found it broke a rule for handling texts, and even repaired it would have yielded about two high-confidence anchors.</td><td data-label="Evidence and its limits">Closed without a result.</td></tr>
+      <tr><th scope="row" data-label="Experiment">An unauthorized re-run</th><td data-label="What was tested">(An incident.)</td><td data-label="What happened">A copy of a test script, when imported, re-ran an evaluation: thirty unauthorized model calls, and a sealed response file overwritten with eight of thirty response texts lost.</td><td data-label="Evidence and its limits">Recorded verdicts and counts were unaffected.</td></tr>
+    </tbody>
+    <tbody>
+
+      <tr><th scope="row" data-label="Experiment">Keyword routing</th><td data-label="What was tested">Whether simple French keyword queries, written for a stated question, find the right passages.</td><td data-label="What happened">For one author they routed a reader to known passages better than browsing by chapter. Losses came later, in merging the results of several queries and in budgeting the reading. Adopted as a provisional router; a cleaned embedding model gave mixed results and remains optional.</td><td data-label="Evidence and its limits">Works and passages the project already knew; says nothing about unformulated relations.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Text-encoding audit</th><td data-label="What was tested">Whether prepared French texts were intact.</td><td data-label="What happened">A character-encoding defect had gone unnoticed for months in the input to one model. Earlier claims resting on that input were qualified, not refuted, and not re-run.</td><td data-label="Evidence and its limits">An audit of the project's own files.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Whole-volume reading by an agent</th><td data-label="What was tested">Whether an agent reading a whole volume finds structure that ranking misses.</td><td data-label="What happened">It found a region of argument about testimony. Cost: about 1.7 million tokens for one volume.</td><td data-label="Evidence and its limits">One volume; findings checked and criticised by other models.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Metadata probe and harvest</th><td data-label="What was tested">How far public library catalogues can identify the library's editions and copies.</td><td data-label="What happened">Internet Archive searched for 2,470 of 2,490 entries, the BnF catalogue for 1,664, the Bavarian union catalogue for 310. 673 entries have a candidate copy of the same year at the Internet Archive or the Bavarian State Library. Several services refused automated clients; the refusals were recorded, not worked around.</td><td data-label="Evidence and its limits">Automated matches; a candidate is not an identification.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Edition matching</th><td data-label="What was tested">Whether automated matches are the catalogued edition.</td><td data-label="What happened">Of 23 high-confidence matches from an earlier survey, 20 agreed with the catalogue record in place, year and printer on reading the title page. In a 31-work pilot, 26 copies agreed in place, year and printer, 4 in year only, and 1 was a different work.</td><td data-label="Evidence and its limits">Title pages read by AI from page images.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Describing books from their apparatus</th><td data-label="What was tested">What a book's title page, table, index and preface say about it.</td><td data-label="What happened">31 works opened, 29 described. 16 had a printed table, 16 an index, 12 both, 11 neither. Repository page labels added little. Cost: about 79,000 tokens a work.</td><td data-label="Evidence and its limits">AI readings; not checked by a person.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Cheaper descriptions</th><td data-label="What was tested">Which single input describes a book best.</td><td data-label="What happened">Average agreement (0–4) with the fuller description: catalogue record 2.3; transcription windows 2.4; index 2.7; table 3.2; table and index 3.5. A script found about two thirds of the table headings in machine transcriptions.</td><td data-label="Evidence and its limits">One AI judge, which knew the input; AI-written references; agreement, not accuracy. The cost of capturing tables is unmeasured.</td></tr>
+      <tr><th scope="row" data-label="Experiment">Inventory of Hume's references</th><td data-label="What was tested">What Hume's texts name, allude to and use.</td><td data-label="What happened">3,642 entries in five kinds. In a first pass over the <cite>Treatise</cite> and <cite>Abstract</cite>, 276 of 631 references were unnamed allusions.</td><td data-label="Evidence and its limits">One AI pass, no second reader. The first pass was frozen before source-identifying scholarship was acquired.</td></tr>
+      <tr><th scope="row" data-label="Experiment">A logic course in its own terms</th><td data-label="What was tested">Whether a reconstruction made before comparison holds up on the page.</td><td data-label="What happened">72 passages checked on 29 page images: 38 of 41 quotations exact, 3 minor variants, none wrong; 37 of 68 paraphrases faithful, 31 incomplete, none mistaken.</td><td data-label="Evidence and its limits">One reconstruction; one AI check; not verified by a person.</td></tr>
+
+
+
+      <tr><th scope="row" data-label="Experiment">Search inside digitized volumes</th><td data-label="What was tested">(An incident.)</td><td data-label="What happened">Automated searches inside digitized volumes went further than had been authorized. Recorded; the rule was restated: the reply to a search is source text, and each printing is a separate copy to be cleared.</td><td data-label="Evidence and its limits">The project's incident record.</td></tr>
+
+    </tbody>
+  </table>
+  </div>
+  <p class="measure"><a href="../methodology/index.html">← Back to the methodology page</a></p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap-wide">
+    <p><strong>Historical Libraries</strong> is a research project of the <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>, <a href="https://morris.umn.edu">University of Minnesota Morris</a>.</p>
+    <p>Pages written with AI assistance under the direction of the principal investigator; see <a href="../about/index.html">About and Credits</a> for authorship, image credits and accessibility.</p>
+    <p>The University of Minnesota is an equal opportunity educator and employer.</p>
+  </div>
+</footer>
+</body>
+</html>
