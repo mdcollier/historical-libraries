@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Computational Research and Methodology · Historical Libraries</title>
-<meta name="description" content="The research problems behind the Historical Libraries projects: discovery, representation, adaptive strategy, epistemic reliability and evaluation, with what the research engine has learned and what remains open.">
+<meta name="description" content="Methods and epistemic foundations of AI-assisted historical scholarship: the five research problems of Historical Libraries (discovery, representation, adaptive strategy, epistemic reliability, and evaluation), what the evolving methodology has learned, and what remains open.">
 <link rel="canonical" href="https://mdcollier.github.io/historical-libraries/methodology/">
 <link rel="stylesheet" href="../assets/css/site.css">
 </head>
@@ -30,31 +30,62 @@
 <main id="main">
 <div class="wrap">
   <p class="crumbs"><a href="../index.html">Home</a> → Computational Research and Methodology</p>
-  <p class="kicker">The research engine</p>
+  <p class="kicker">Historical Libraries · Shared methodological program</p>
   <h1>Computational Research and Methodology</h1>
-  <p class="lead">Most digital tools ask what is in a collection. These projects ask a harder question. Which books in a historical library bear on a philosopher's problems, and how would we know? Answering it means searching thousands of early printed books in French and Latin, most never edited, for arguments that may never use the philosopher's words. It also means doing so in a way that a historian can check.</p>
+  <p class="subtitle">Methods and epistemic foundations of AI-assisted historical scholarship</p>
+  <div class="rq">
+    <p class="rq-label">Research question</p>
+    <p class="rq-text">How can computational methods identify historically significant intellectual relationships while preserving the evidential standards of historical and philosophical scholarship?</p>
+  </div>
+  <p class="lead">Most digital tools ask what is in a collection. The two investigations of Historical Libraries ask a harder question. Which books in a historical library bear on a philosopher's problems, and how would we know? Answering it means searching thousands of early printed books in French and Latin, most never edited, for arguments that may never use the philosopher's words. It also means doing so in a way that a historian can check.</p>
   <p class="pullquote">The difficulty is not only finding a parallel. It is knowing what kind of thing has been found: a new connection, a commonplace of the period, or a relationship scholars established long ago.</p>
 
   <aside class="callout" aria-labelledby="evidence-h">
     <h2 id="evidence-h">How to read the evidence on these pages</h2>
-    <p>Each example ends with a note on what it rests on: an automated match, a model's reading, an AI check of a page image, a judgment by a model or by a person. It also says how far it has been checked. Whether a result has already appeared elsewhere does not change that note. No result on these pages has been verified by a specialist in early modern French or Latin philosophy. The examples come from the <span lang="fr">La Flèche</span> project, where the methods were developed.</p>
+    <p>Each example ends with a short evidence note: what the result rests on (an automated match, a model's reading, an AI check of a page image, a judgment by a model or by a person) and how far it has been checked. The examples come from Hume and <span lang="fr">La Flèche</span>, where the methods were developed; the full evidence for each trial is in the <a href="../methodology/record.html">experimental record</a>.</p>
+    <p>The methodology distinguishes seven evidential dimensions, so that evidence of one kind is never taken for evidence of another: a verified quotation, for instance, says nothing about access, and a striking parallel says nothing about influence.</p>
+    <dl class="terms dims">
+      <div><dt>Bibliographic evidence</dt><dd>What a catalogue record or title page shows about a book, its edition, and its copy.</dd></div>
+      <div><dt>Textual verification</dt><dd>Whether a quotation or transcription matches the printed page.</dd></div>
+      <div><dt>Philosophical interpretation</dt><dd>What an argument says, and how it stands to an argument of Hume's.</dd></div>
+      <div><dt>Historical access</dt><dd>Whether a thinker could have consulted a particular book at a particular time.</dd></div>
+      <div><dt>Influence</dt><dd>Whether a book shaped a thinker's ideas, established by evidence of access and use.</dd></div>
+      <div><dt>Originality</dt><dd>Whether a relationship has already been identified in the scholarship.</dd></div>
+      <div><dt>Scholarly verification</dt><dd>Confirmation of a reading or a claim by a qualified human specialist.</dd></div>
+    </dl>
   </aside>
 
-  <h2>Five research problems</h2>
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul>
+      <li><a href="#problems">Five research problems</a></li>
+      <li><a href="#engine">An adaptive research methodology</a></li>
+      <li><a href="#evolution">Evolution of the research methodology</a></li>
+      <li><a href="#discovery">1. Discovery</a></li>
+      <li><a href="#representation">2. Representation</a></li>
+      <li><a href="#strategy">3. Adaptive strategy</a></li>
+      <li><a href="#reliability">4. Epistemic reliability</a></li>
+      <li><a href="#evaluation">5. Evaluation</a></li>
+      <li><a href="#new-or-known">Originality and prior scholarship</a></li>
+      <li><a href="#open">Outstanding research questions</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="problems">Five research problems</h2>
   <ol class="problems">
-    <li><a href="#discovery">Discovery</a><span>How do you find what matters in a library nobody has read for this purpose?</span></li>
-    <li><a href="#representation">Representation</a><span>What must a library, a book and a debate look like for a machine to search them honestly?</span></li>
-    <li><a href="#strategy">Adaptive strategy</a><span>Where should limited reading go, and when does a lead deserve more?</span></li>
-    <li><a href="#reliability">Epistemic reliability</a><span>When can a machine reading of an old book be trusted, and how far?</span></li>
-    <li><a href="#evaluation">Evaluation</a><span>How do you test a method when there is no answer key, and tell new from known?</span></li>
+    <li><a href="#discovery">Discovery</a><span>How can computational methods identify potentially significant intellectual relationships across historical collections?</span></li>
+    <li><a href="#representation">Representation</a><span>How should historical texts, editions, collections, and philosophical debates be represented computationally?</span></li>
+    <li><a href="#strategy">Adaptive strategy</a><span>How can computational and scholarly inquiry adapt in response to emerging evidence, promising discoveries, and unsuccessful investigations?</span></li>
+    <li><a href="#reliability">Epistemic reliability</a><span>What evidence and verification are required to warrant confidence in AI-assisted historical and philosophical analyses?</span></li>
+    <li><a href="#evaluation">Evaluation</a><span>How can we assess the accuracy, scholarly significance, originality, and computational efficiency of AI-assisted discovery?</span></li>
   </ol>
 
-  <h2 id="engine">The engine: an adaptive cycle</h2>
-  <p class="measure">The research engine is not a pipeline that runs once. It is a cycle that begins from a question, and each turn changes the question. A search surfaces passages. A passage is placed in its book, edition and copy, and read against a comparison class. It is checked against the page and against the scholarship. The result is recorded, negative or positive, and is meant to redirect the next search. The cycle describes how the work has come to be organised; it is not a claim that every turn succeeds.</p>
+  <h2 id="engine">An adaptive research methodology</h2>
+  <p class="measure">The methodology is not a pipeline that runs once. It is a cycle that begins from a question, and each turn changes the question. A search surfaces passages. A passage is placed in its book, edition, and copy, and read against a comparison class: the other books of the period that say similar things. It is checked against the page and against the scholarship. The result is recorded, negative or positive, and redirects the next search. The cycle describes how the work has come to be organized. It is an evolving research methodology, carried out by AI systems and people under the principal investigator's direction, rather than a finished, validated, or autonomous research engine.</p>
   <figure class="cycle">
     <svg viewBox="0 0 820 520" role="img" aria-labelledby="cycle-title cycle-desc">
-      <title id="cycle-title">The research engine as an adaptive cycle</title>
-      <desc id="cycle-desc">A question sits at the centre. Around it, six stages follow one another clockwise: discover; identify and describe; compare; verify; review and record; re-aim. Re-aiming feeds back into the question.</desc>
+      <title id="cycle-title">The research methodology as an adaptive cycle</title>
+      <desc id="cycle-desc">A question sits at the center. Around it, six stages follow one another clockwise: discover; identify and describe; compare; verify; review and record; re-aim. Re-aiming feeds back into the question.</desc>
       <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
       <path class="arrow" d="M410,225 L410,94"/>
       <path class="arrow" d="M517,78 Q575,95 600,136"/>
@@ -77,12 +108,13 @@
       <li><strong>Identify and describe:</strong> which edition and which copy; what the book treats, in its own terms.</li>
       <li><strong>Compare:</strong> read the passage in context and against the class of books that say similar things.</li>
       <li><strong>Verify:</strong> check quotations against the page image, and the scholarship for what is already known.</li>
-      <li><strong>Review and record:</strong> an independent check; negative results and corrections kept.</li>
+      <li><strong>Review and record:</strong> a separate check; negative results and corrections kept.</li>
       <li><strong>Re-aim:</strong> new leads, narrower questions, neglected parts of the library; back to the question.</li>
     </ol>
+    <figcaption class="cycle-caption">The adaptive cycle. A question sits at the center; six stages follow one another clockwise, and re-aiming feeds back into the question. The stages are also given as a text list, which replaces the diagram on narrow screens.</figcaption>
   </figure>
 
-  <h3>How the engine has changed</h3>
+  <h3 id="evolution">Evolution of the research methodology</h3>
   <ol class="timeline">
     <li><b>2026 · A similarity instrument.</b><span>French texts from the library were compared with Hume's by computed similarity. Ranked lists of candidate passages were published for scholarly inspection.</span></li>
     <li><b>2026 · Testing it against known cases.</b><span>The tests showed what ranking hides. Fixed-length lists missed dispersed contact, known cases were lost inside the machinery, and scores proved useful only as filters. Small and hosted models failed as readers. A wider net was added, and scores were demoted to triage.</span></li>
@@ -93,20 +125,22 @@
   </ol>
 
   <h2 id="discovery">1. Discovery</h2>
-  <p class="measure">There are two ways into a library, and neither is assumed to be better. <strong>From the philosopher to the library:</strong> start from what the text names, attacks, illustrates and takes for granted, then look for it in the books. <strong>From the library to the philosopher:</strong> describe each book in its own terms first, and only then ask whether anything in it meets a problem the philosopher treats. The first finds what one already knows to look for. The second can find what nobody has thought to look for, and it keeps material that leads nowhere, which is part of an honest picture of a library. Neither direction is new in itself: Dario Perinetti's study of Hume and the <span lang="fr">La Flèche</span> catalogue already worked from the library towards Hume (see the <a href="../hume-la-fleche/index.html#references">references</a>). What these projects add is the attempt to do so across a whole catalogue, with computational aids and explicit evidence notes.</p>
+  <p class="rq-inline">How can computational methods identify potentially significant intellectual relationships across historical collections?</p>
+  <p class="measure">There are two ways into a library, and neither is assumed to be better. <strong>From the philosopher to the library:</strong> start from what the text names, attacks, illustrates, and takes for granted, then look for it in the books. <strong>From the library to the philosopher:</strong> describe each book in its own terms first, and only then ask whether anything in it meets a problem the philosopher treats. The first tends to find what one already knows to look for, although a close reading of the philosopher's own text can also lead somewhere unexpected. The second can find what nobody has thought to look for, and it keeps material that leads nowhere, which gives a fuller picture of a library. Neither direction is new in itself: Dario Perinetti's study of Hume and the <span lang="fr">La Flèche</span> catalogue already worked from the library toward Hume (see the <a href="../hume-la-fleche/index.html#references">references</a>). What Historical Libraries adds is the attempt to do so across a whole catalogue, with computational aids and explicit evidence notes.</p>
 
   <p class="measure">Named references are a thinner way in than one might expect. In a first pass over the <cite>Treatise</cite> and the <cite>Abstract</cite>, 276 of 631 references were unnamed allusions of the kind "some philosophers say". Hume's examples, his technical terms and the schools he mentions offer far more places to start; an inventory of all five kinds now holds 3,642 entries.</p>
-  <p class="evidence"><b>Evidence:</b> one AI pass over Hume's texts, with no second reader. Not checked by a person.</p>
+  <p class="evidence"><b>Evidence:</b> one AI pass over Hume's texts; not yet checked by a second reader.</p>
 
-  <p class="measure">Ranking by similarity, the first instrument's method, finds a great deal and hides a great deal. A well-known locus, Hume's discussion of personal identity, had the highest similarity in the corpus, yet it was absent from the first fifty pairs and appeared only when the list was extended to one hundred. A trace of fifteen test pairs found that all fifteen survived the early stages and all were lost at a later pruning stage; most of the fifteen were afterwards judged not to be real cases.</p>
+  <p class="measure">Ranking by similarity, the first instrument's method, finds a great deal, and testing it showed what it can hide. A well-known locus, Hume's discussion of personal identity, had the highest similarity in the corpus, yet it was absent from the first fifty pairs and appeared only when the list was extended to one hundred. A trace of fifteen test pairs found that all fifteen survived the early stages and all were lost at a later pruning stage; most of the fifteen were afterwards judged not to be real cases.</p>
   <p class="evidence"><b>Evidence:</b> the instrument's own records. The judgment that most of the fifteen were not real cases came from one close reading and from model adjudication delegated by the principal investigator.</p>
 
-  <p class="measure">An AI agent instructed to read a whole volume with a question in mind can notice structure that ranking does not show. In one case it found a region of argument about testimony, at a cost on the order of 1.7 million tokens (the units of text a model reads and writes) for one volume. Its findings meant little until they had been checked and criticised.</p>
+  <p class="measure">An AI agent instructed to read a whole volume with a question in mind can notice structure that ranking does not show. In one case it found a region of argument about testimony, at a cost on the order of 1.7 million tokens (the units of text a model reads and writes) for one volume. Its findings then became leads for checking and criticism.</p>
   <p class="evidence"><b>Evidence:</b> one model's reading of one volume, followed by checks and criticism by other models.</p>
 
 
   <h2 id="representation">2. Representation</h2>
-  <p class="measure">A machine searches what it is given. If the library is represented carelessly, the search inherits the carelessness. Three principles have emerged.</p>
+  <p class="rq-inline">How should historical texts, editions, collections, and philosophical debates be represented computationally?</p>
+  <p class="measure">A machine searches what it is given, so how the library is represented determines what the search can find. Three principles have emerged.</p>
   <p class="measure"><strong>Keep identities apart.</strong> A line in an eighteenth-century catalogue is not a book, and a scan found online is not the library's copy.</p>
   <ol class="chain" aria-label="Seven identities kept distinct">
     <li><b>Catalogue entry</b>a line in the 1776–77 catalogue</li>
@@ -119,58 +153,61 @@
   </ol>
   <p class="measure">A match on year and title is not edition identity. Uncertain and conflicting matches are kept, not forced into an identification.</p>
 
-  <p class="measure">Matching is fragile even when it looks secure. Of 23 automated matches rated high-confidence in an earlier survey, 20 agreed with the catalogue record in place, year and printer when their title pages were read. Agreement on the title page is strong evidence of the same edition, though not proof: issues and states of one edition can differ. In a pilot of 31 works, 26 copies agreed with the catalogue record in place, year and printer, 4 in year only, and 1 was a different work altogether.</p>
-  <p class="evidence"><b>Evidence:</b> title pages read by an AI system from page images. Not checked by a person.</p>
+  <p class="measure">Reading title pages puts automated matches to the test. Of 23 automated matches rated high-confidence in an earlier survey, 20 agreed with the catalogue record in place, year and printer when their title pages were read. Agreement on the title page is strong evidence of the same edition, though not proof: issues and states of one edition can differ. In a pilot of 31 works, 26 copies agreed with the catalogue record in place, year and printer, 4 in year only, and 1 was a different work altogether.</p>
+  <p class="evidence"><b>Evidence:</b> title pages read by an AI system from page images; not yet checked by a person.</p>
 
   <p class="measure"><strong>Describe a book in its own terms before comparing it.</strong> A school logic course is first reconstructed as its author organized it: what it teaches, in what order, against whom. That reconstruction is frozen before any comparison with Hume is written, so that what Hume is looking for cannot quietly reshape what the book is said to contain.</p>
   <p class="measure"><strong>Represent debates, not just pairs.</strong> When Régis and Hume were compared on testimony, a model analyst rated none of the shared moves as specific to Régis rather than common to seventeenth-century arguments for Christianity from attested facts. The significant object may be a debate that many books share, which a list of pairs cannot represent.</p>
-  <p class="evidence"><b>Evidence:</b> one model analyst's reading, written up with AI assistance; not reviewed by a second reader.</p>
+  <p class="evidence"><b>Evidence:</b> one AI model's reading, not yet reviewed by a second reader or verified by a specialist; see the zone page linked from <a href="../hume-la-fleche/index.html#case-study">Hume and <span lang="fr">La Flèche</span></a>.</p>
 
   <h2 id="strategy">3. Adaptive strategy</h2>
-  <p class="measure">Reading costs time, money and attention, and a library of about 2,500 records cannot be read closely. The working scheme spends little on every record and more only where a lead justifies it. A promising find sends the inquiry on to related works, authors and chapters. Some effort is kept for neglected sections of the library, so that present views of Hume do not decide in advance what can be found. The measure is worthwhile connections, not volumes processed.</p>
+  <p class="rq-inline">How can computational and scholarly inquiry adapt in response to emerging evidence, promising discoveries, and unsuccessful investigations?</p>
+  <p class="measure">Reading costs time, money, and attention, and a library of about 2,500 records cannot be read closely. The working scheme spends little on every record and more only where a lead justifies it. A promising find sends the inquiry on to related works, authors, and chapters. Some effort is kept for neglected sections of the library, so that present views of Hume do not decide in advance what can be found. The measure is worthwhile connections, not volumes processed.</p>
 
   <div class="tiers" role="list" aria-label="Three levels of effort">
     <div class="tier" role="listitem"><p class="k">Breadth</p><p class="n">2,470</p><p>catalogue records searched in a public digital repository by script; 673 have a candidate copy of the same year at the Internet Archive or the Bavarian State Library. Cost: machine time only, from seconds to a few minutes a record.</p></div>
     <div class="tier" role="listitem"><p class="k">Description</p><p class="n">31</p><p>works opened and described from what each offered: title page, table, index, preface. Cost of the full protocol: about 79,000 tokens a work. The cost of capturing a table alone has not yet been measured.</p></div>
     <div class="tier" role="listitem"><p class="k">Depth</p><p class="n">7</p><p>school logic courses read in part on one question; one course reconstructed whole (about 380,000 tokens). One volume read whole by an agent: about 1.7 million tokens.</p></div>
   </div>
-  <p class="evidence"><b>Evidence:</b> project logs of November 2026. Token counts are the AI agents' recorded usage and are approximate. The counts measure effort, not results.</p>
+  <p class="evidence"><b>Evidence:</b> project logs of November 2026. Token counts are approximate and measure computational effort, not research productivity or environmental sustainability.</p>
 
 
 
   <h2 id="reliability">4. Epistemic reliability</h2>
-  <p class="measure">Every claim the engine makes passes through a chain of transcriptions and readings, and each link can fail.</p>
+  <p class="rq-inline">What evidence and verification are required to warrant confidence in AI-assisted historical and philosophical analyses?</p>
+  <p class="measure">Every claim passes through a chain of transcriptions and readings, and each link needs its own check.</p>
   <ul class="measure">
     <li><strong>The text itself.</strong> Machine transcription of early printing reads the long s as f and mangles abbreviations, so searches must include the misread spellings.
 
     A character-encoding defect in prepared French texts went unnoticed for months in the input to one model. Page images showed a paragraph file merging and splitting printed paragraphs and reading marginal notes into the text. An apparent misquotation turned out to be a transcription error.
 
     </li>
-    <li><strong>Agreement between models is not confirmation.</strong> Models write fluent, well-hedged comparisons quickly, and models built alike tend to agree. In a qualification series, no pair of AI models qualified as primary reviewers. In a separate calibration, none of three hosted models met the floor set for reading.</li>
-    <li><strong>An AI check of a page image is not human verification.</strong> It is reported as what it is.</li>
+    <li><strong>Agreement between models is not confirmation.</strong> Models built alike tend to agree, so agreement among AI systems is not specialist verification. In a qualification series, no pair of AI models qualified as primary reviewers, and in a separate calibration none of three hosted models met the floor set for reading.</li>
+    <li><strong>Each check is reported as what it is.</strong> An AI check of a page image is recorded as such, distinct from human verification.</li>
   </ul>
 
-  <div class="chart" role="figure" aria-labelledby="qp-title">
+  <div class="chart" role="figure" aria-labelledby="qp-title" aria-describedby="qp-sub">
     <p class="chart-title" id="qp-title">In one reconstruction, quotations held up better than summaries</p>
-    <p class="chart-sub">An AI reconstruction of a seventeenth-century Latin logic course, checked passage by passage by a second AI reading of 29 page images</p>
+    <p class="chart-sub" id="qp-sub">An AI reconstruction of a seventeenth-century Latin logic course, checked passage by passage by a second AI reading of 29 page images</p>
     <ul class="legend"><li>Agrees with the page (exact quotation; faithful paraphrase)</li><li class="b">Partial (minor variant; something left out)</li></ul>
     <div class="stack-row"><div class="lab"><span>Quotations (41)</span><span>38 exact · 3 minor variants · 0 wrong</span></div><div class="stack" aria-hidden="true"><span class="a" style="width:92.7%"></span><span class="b" style="width:7.3%"></span></div></div>
     <div class="stack-row"><div class="lab"><span>Paraphrases (68)</span><span>37 faithful · 31 incomplete · 0 mistaken</span></div><div class="stack" aria-hidden="true"><span class="a" style="width:54.4%"></span><span class="b" style="width:45.6%"></span></div></div>
   </div>
-  <p class="measure">In this one reconstruction, the model's quotations could be trusted further than its summaries. Nearly half the paraphrases left out something on the page, such as a qualification or a reason, and that is often where the philosophy lies.</p>
-  <p class="evidence"><b>Evidence:</b> one reconstruction, one AI check of the page images. Neither the reconstruction nor the check has been verified by a person.</p>
+  <p class="measure">The result is instructive. The model's quotations held up far better than its summaries: nearly half the paraphrases left out something on the page, such as a qualification or a reason, which is often where the philosophy lies. As a single reconstruction, it suggests rather than establishes a general rule.</p>
+  <p class="evidence"><b>Evidence:</b> one reconstruction and one AI check of the page images; not yet verified by a person.</p>
 
 
   <h2 id="evaluation">5. Evaluation</h2>
-  <p class="measure">There is no answer key for "which books matter to Hume". Every way of testing a method borrows its standard from somewhere, and the borrowing has to be stated.</p>
+  <p class="rq-inline">How can we assess the accuracy, scholarly significance, originality, and computational efficiency of AI-assisted discovery?</p>
+  <p class="measure">There is no answer key for "which books matter to Hume." Every way of testing a method borrows its standard from somewhere, and the borrowing has to be stated.</p>
   <ul class="measure">
-    <li><strong>Circular standards.</strong> A second embedding model recovered 8 of 27 reference cases. But the reference set had been shaped by the first model, so the comparison could not decide between them.</li>
+    <li><strong>Circular standards.</strong> A second embedding model (a different way of computing the similarity of passages) recovered 8 of 27 reference cases. But the reference set had been shaped by the first model, so the comparison could not decide between them. Reference sets must be independent of the methods they test.</li>
     <li><strong>Scores as filters.</strong> When a panel of three models read 18 French pairs that had passed the score, it retained 5. The provisional rule adopted: a score can exclude and order a queue for review; it does not select.</li>
   </ul>
 
-  <div class="chart" role="figure" aria-labelledby="tr-title">
+  <div class="chart" role="figure" aria-labelledby="tr-title" aria-describedby="tr-sub">
     <p class="chart-title" id="tr-title">Which part of a book best describes it?</p>
-    <p class="chart-sub">Average agreement with a fuller description, 0 to 4, as rated by an AI judge, for descriptions written from one input only</p>
+    <p class="chart-sub" id="tr-sub">Average agreement with a fuller description, 0 to 4, as rated by an AI judge, for descriptions written from one input only</p>
     <ul class="bars">
       <li><span class="name">Catalogue record alone</span><span class="track"><span class="fill" style="width:58.5%"></span></span><span class="val">2.3</span></li>
       <li><span class="name">Windows of machine transcription (27 books)</span><span class="track"><span class="fill" style="width:61%"></span></span><span class="val">2.4</span></li>
@@ -179,19 +216,19 @@
       <li><span class="name">Table and index together</span><span class="track"><span class="fill" style="width:88%"></span></span><span class="val">3.5</span></li>
     </ul>
   </div>
-  <p class="measure">Among the inputs tested, and judged against AI-written references, a book's table of contents, once captured, gave the most for the least. Writing a description from a captured table is quick. Capturing the table is not: a script found about two thirds of the headings in machine transcriptions, which is not enough. The cost of capturing tables by a reader, human or AI, has not yet been measured. And the scores measure agreement between AI descriptions, not accuracy as a scholar would judge it.</p>
+  <p class="measure">Among the inputs tested, a book's table of contents, once captured, gave the most for the least: a promising basis for describing a library at scale. Capturing tables is the next problem: a script found about two thirds of the headings in machine transcriptions, and the cost of capture by a reader, human or AI, is still to be measured. The scores measure agreement with AI-written reference descriptions, which is not necessarily scholarly accuracy.</p>
   <p class="evidence"><b>Evidence:</b> 29 books; one AI judge, which knew which input it was scoring; reference descriptions themselves written by AI. A preliminary developmental trial.</p>
 
 
-  <h3 id="new-or-known">New, or known?</h3>
-  <p class="measure">The hardest evaluation is not technical. When the engine surfaces a striking parallel, has it found something, or recovered what scholars established long ago? Hume's debts to Malebranche on causation, and to Bayle on scepticism, have been studied for generations. A method that "discovers" them has only shown that it works. Even the idea of reading Hume against this library has a precedent: Dario Perinetti has used the college's catalogue and its surviving books to reconstruct the intellectual world in which Hume wrote the <cite>Treatise</cite>. Hume himself tied his argument against miracles to a conversation at the college. A parallel may also be a commonplace of its period, shared by dozens of books, which singles out none of them.</p>
-  <p class="measure">So the projects claim no novelty without a literature check, and they treat literature discovery as part of the research, not a preliminary. Searches of the scholarship are logged, both for the library's traditions and for Hume.</p>
+  <h3 id="new-or-known">Originality and prior scholarship</h3>
+  <p class="measure">The hardest evaluation is not technical. When the methodology surfaces a striking parallel, has it found something, or recovered what scholars established long ago? Hume's debts to Malebranche on causation, and to Bayle on skepticism, have been studied for generations. A method that "discovers" them has recovered what was already known: useful calibration, showing that the method can recover some relations scholars have established, while discovery means finding new ones. Even the idea of reading Hume against this library has a precedent: Dario Perinetti has used the college's catalogue and its surviving books to reconstruct the intellectual world in which Hume wrote the <cite>Treatise</cite>. Hume himself tied his argument against miracles to a conversation at the college. A parallel may also be a commonplace of its period, shared by dozens of books, which singles out none of them.</p>
+  <p class="measure">The investigations therefore treat literature discovery as part of the research, not a preliminary: novelty is claimed only after a logged search of the scholarship, for the library's traditions and for Hume. Because a search can miss what exists, an unsuccessful search does not by itself establish originality.</p>
 
   <p class="measure">On the Hume side, a log records which scholarly sources each reader saw. The first inventory of Hume's references was frozen before any source-identifying scholarship was acquired, so that the two could not shape each other unnoticed. Negative results of a literature search are reported with their limits. One search found no study naming French or Jesuit sources for the Catholic examples in <cite>Treatise</cite> 1.3.8–1.3.10, but one major index refused automated queries and another was not searched.</p>
   <p class="evidence"><b>Evidence:</b> logged searches of public indexes and open-access scholarship, made by AI agents.</p>
 
 
-  <h2 id="open">What remains open</h2>
+  <h2 id="open">Outstanding research questions</h2>
   <ul class="measure">
     <li>Can the bottom-up direction find a relation no scholar has proposed, and can anyone then evaluate it?</li>
     <li>How should a debate shared by many books be represented, so that one book is not mistaken for a source?</li>
@@ -202,14 +239,19 @@
     <li>What did the college hold and teach in the 1730s? No computation answers that; archives might.</li>
   </ul>
 
-  <p class="measure"><a href="../methodology/record.html">The experimental record: the principal trials, failures and incidents, with their evidence →</a></p>
-  <p class="note">Written in November 2026 by an AI system (Claude, made by Anthropic) from the project's records, under the direction of the principal investigator. Earlier versions were checked against the records by other AI systems, and an independent AI adviser reviewed the design. No person has yet reviewed the text.</p>
+  <p class="measure"><a href="../methodology/record.html">The experimental record: the principal trials, negative results, and incidents, with their evidence →</a></p>
+  <p class="note">Written in November 2026, and revised in December 2026, by an AI system (Claude, made by Anthropic) from the project's records, under the direction of the principal investigator, who authorized its publication. The research it reports is AI-assisted and documented in the experimental record; verification of individual readings by specialists in early modern philosophy is part of the program's next stage.</p>
 </div>
 </main>
 <footer class="site-footer">
   <div class="wrap-wide">
-    <p><strong>Historical Libraries</strong> is a research project of the <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>, <a href="https://morris.umn.edu">University of Minnesota Morris</a>.</p>
-    <p>Pages written with AI assistance under the direction of the principal investigator; see <a href="../about/index.html">About and Credits</a> for authorship, image credits and accessibility.</p>
+    <p><strong>Historical Libraries</strong> is a project of the <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>, <a href="https://morris.umn.edu">University of Minnesota Morris</a>, in the Lab's research area Responsible AI in Education and Scholarship.</p>
+    <ul class="footer-links">
+      <li><a href="https://mdcollier.github.io/hume-lafleche-catalogue/">Hume and <span lang="fr">La Flèche</span> research pages</a></li>
+      <li><a href="https://umn-morris-rai.github.io/projects/">The Lab's projects</a></li>
+      <li><a href="../about/index.html">About and Credits</a></li>
+    </ul>
+    <p>Pages written with AI assistance under the direction of the principal investigator; see <a href="../about/index.html">About and Credits</a> for authorship, image credits, and accessibility.</p>
     <p>The University of Minnesota is an equal opportunity educator and employer.</p>
   </div>
 </footer>
