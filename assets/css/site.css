@@ -412,6 +412,7 @@ tbody th { font-weight: 600; width: 26%; }
 .framework .dim b { color: var(--text); font-weight: 600; }
 .priorities { max-width: 46em; }
 /* Streamlined methodology page: an open section index (no shaded panel), compact definition lists */
+.lf-page .toc, .founders-page .toc,
 .method-page .toc { background: none; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 12px 0 6px; }
 .levels { max-width: 46em; }
 .method-page .framework div, .method-page .levels div { margin-bottom: 8px; }
@@ -425,3 +426,12 @@ tbody th { font-weight: 600; width: 26%; }
 .founders-page h3 a { color: var(--link); }
 /* A single prominent link to the Research Portal (home and Hume and La Flèche) */
 .portal-link { font-weight: 600; font-size: 1.05rem; margin: 4px 0 8px; }
+/* Hume and La Flèche and Founders: an unobtrusive early portal link; open definition lists */
+.portal-note { font-size: 0.95rem; color: var(--muted); }
+.progress { max-width: 46em; }
+.progress div { margin-bottom: 10px; }
+/* Home: investigation links styled as links; the Research Portal as a principal destination (rules above and below, no box) */
+.home .entrance .go { text-decoration: underline; text-underline-offset: 2px; }
+.home .portal { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 44px 0 0; padding: 6px 0 14px; }
+.home .portal > h2 { margin: 22px 0 12px; }
+.home .portal .portal-link { font-size: 1.12rem; }
