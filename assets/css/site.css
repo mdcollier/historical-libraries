@@ -121,6 +121,44 @@ li { margin-bottom: 6px; }
   .intro-2col .lead { font-size: 1.14rem; }
   .plate-side { margin-top: 6px; }
 }
+/* Home page opening composition (scoped to .home so other pages are unchanged).
+   Title, then a smaller lighter italic subtitle; introduction at body size; the research
+   question at reading weight beside it, its top aligned with the first line of text. */
+main:has(> .home) { padding-top: 30px; }
+.home h1 { font-size: clamp(1.8rem, 1.2rem + 2vw, 2.7rem); line-height: 1.15; letter-spacing: -0.005em; margin: 0 0 6px; }
+.home .subtitle { font: italic 400 1.2rem/1.4 var(--serif); margin: 0 0 22px; }
+.home .intro { gap: 4px 48px; margin: 0; }
+.home .intro-text p { max-width: 38em; margin: 0 0 14px; }
+.home .intro .rq { margin: 0 0 14px; max-width: none; padding: 16px 22px 18px; }
+.home .rq-label { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.09em; margin: 0 0 6px; }
+.home .rq-text { font: 400 1.14rem/1.5 var(--serif); }
+.home .entrances { margin-top: 22px; }
+.home .entrance h2, .home .method-band h2, .home section > h2 { font-size: 1.6rem; }
+/* Methodology on the home page: an open section (no enclosing card); the five problems stay cards */
+.home .method-band { background: none; border: 0; border-radius: 0; padding: 0; margin: 56px 0 8px; }
+.home .method-band h2 { margin: 0 0 14px; }
+.home .method-band .measure { max-width: 42em; }
+.home .method-band .problems { margin: 18px 0 18px; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); }
+.home .method-band .problems li { background: var(--surface); padding: 14px 16px 16px; }
+.home .method-band .problems li span { font-size: 0.92rem; line-height: 1.5; }
+/* Resources and principles: same section rhythm and card typography as the methodology section */
+.home section > h2 { margin: 56px 0 14px; }
+.home section > .measure { max-width: 42em; }
+.home .resources { margin-top: 18px; }
+.home .resource > span { display: block; font-size: 0.92rem; line-height: 1.5; }
+/* Research principles: open columns with a rule above each, not bordered cards */
+.home .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px 36px; margin: 18px 0 8px; }
+.home .principles > div { border-top: 2px solid var(--maroon); padding-top: 14px; }
+.home .principles h3 { font-size: 1.15rem; margin: 0 0 8px; }
+.home .principles p { font-size: 1rem; line-height: 1.6; margin: 0; }
+@media (prefers-color-scheme: dark) { .home .principles > div { border-top-color: var(--link); } }
+@media (min-width: 1000px) {
+  .home .method-band .problems { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .home .intro { grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); }
+  .home .intro .rq { margin-top: 0.3em; }   /* box top meets the cap height of the first line, not its leading */
+}
 .plate-link { display: block; }
 .plate-link:focus-visible img { outline: 3px solid var(--focus); outline-offset: 2px; }
 
@@ -241,11 +279,14 @@ tbody th { font-weight: 600; width: 26%; }
 @media (prefers-color-scheme: dark) { .flag-public { border-left-color: var(--link); } }
 
 /* Footer */
-.site-footer { border-top: 1px solid var(--line); background: var(--surface); font-size: 0.9rem; color: var(--muted); }
-.site-footer .wrap-wide { padding-top: 22px; padding-bottom: 28px; }
+.site-footer { border-top: 1px solid var(--line); background: var(--surface); font-size: 0.9rem; line-height: 1.6; color: var(--muted); }
+.site-footer .wrap-wide { padding-top: 22px; padding-bottom: 26px; }
 .site-footer p { margin: 0 0 6px; }
-.footer-links { list-style: none; padding: 0; margin: 4px 0 10px; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.site-footer strong { font-weight: 600; color: var(--text); }
+.footer-links { list-style: none; padding: 0; margin: 0 0 8px; display: flex; flex-wrap: wrap; gap: 2px 0; }
 .footer-links li { margin: 0; }
+.site-footer .eoe { font-size: 0.84rem; margin: 0; }
+.footer-links li + li::before { content: "·"; content: "·" / ""; padding: 0 10px; color: var(--muted); }   /* separator; empty alternative text, so it is not announced */
 
 /* Chart colours: validated pairs (light #9a1b2f/#c98a00 on white; dark #c93f57/#b8860b on #211e24);
    every mark carries a visible text label, so identity never rests on colour alone */
@@ -363,3 +404,24 @@ tbody th { font-weight: 600; width: 26%; }
   body { background: #fff; color: #000; }
   a { color: #000; }
 }
+
+/* Methodology page: the five questions of epistemic justification, each with its evidential dimensions */
+.framework { max-width: 46em; }
+.framework dd { font-size: 0.98rem; }
+.framework .dim { display: block; font-size: 0.9rem; color: var(--muted); margin-top: 3px; }
+.framework .dim b { color: var(--text); font-weight: 600; }
+.priorities { max-width: 46em; }
+/* Streamlined methodology page: an open section index (no shaded panel), compact definition lists */
+.method-page .toc { background: none; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 12px 0 6px; }
+.levels { max-width: 46em; }
+.method-page .framework div, .method-page .levels div { margin-bottom: 8px; }
+.about-page .person { line-height: 1.5; }
+/* Libraries of the Founders: three objectives in open columns (single column on narrow screens) */
+.objectives { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px 32px; margin: 16px 0 18px; }
+.objectives > div { border-top: 2px solid var(--maroon); padding-top: 12px; }
+.objectives h3 { font-size: 1.1rem; margin: 0 0 6px; }
+.objectives p { margin: 0; }
+@media (prefers-color-scheme: dark) { .objectives > div { border-top-color: var(--link); } }
+.founders-page h3 a { color: var(--link); }
+/* A single prominent link to the Research Portal (home and Hume and La Flèche) */
+.portal-link { font-weight: 600; font-size: 1.05rem; margin: 4px 0 8px; }
